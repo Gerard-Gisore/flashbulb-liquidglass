@@ -644,7 +644,7 @@ fun BoothScreen(store: PrintStore) {
                     }
 
                     // Fresh captured print floating polaroid preview
-                    AnimatedVisibility(
+                    androidx.compose.animation.AnimatedVisibility(
                         visible = freshPrint != null && phase == BoothPhase.READY,
                         enter = fadeIn() + slideInVertically { it / 2 },
                         exit = fadeOut() + slideOutVertically { it / 2 },
